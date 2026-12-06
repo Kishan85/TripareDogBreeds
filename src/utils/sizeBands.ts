@@ -1,6 +1,6 @@
 import type {Breed, SizeBand} from '../types/breed';
 
-// Buckets from avg male weight (kg): <10 small, <25 medium, <40 large, else giant
+// Buckets from avg male weight 
 export function getBreedWeightKg(breed: Breed): number {
   const {min, max} = breed.attributes.male_weight;
   return (min + max) / 2;

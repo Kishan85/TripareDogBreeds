@@ -54,7 +54,7 @@ async function fetchBreedsPage(page: number): Promise<BreedsPageResponse> {
   });
 }
 
-// Dog API serves ~283 breeds at 48/page. Pull every page and merge.
+// Dog API serves Pull every page and merge.
 export async function fetchAllBreeds(): Promise<Breed[]> {
   const first = await fetchBreedsPage(1);
   const lastPage = Math.min(
